@@ -1,14 +1,14 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
-
-        seen = {}
+        mpp = {}
 
         for i,x in enumerate(nums):
+            
             needed = target - x
 
-            if needed in seen:
-                return [seen[needed],i]
+            if needed in mpp:
+                return [mpp[needed],i]
 
-            seen[x] = i
+            mpp[x] = i
 
         
