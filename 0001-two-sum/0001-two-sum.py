@@ -3,12 +3,10 @@ class Solution:
         mpp = {}
 
         for i,x in enumerate(nums):
-            
             needed = target - x
 
             if needed in mpp:
                 return [mpp[needed],i]
 
             mpp[x] = i
-
         
